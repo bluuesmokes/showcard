@@ -40,10 +40,6 @@ app.*.map.json
 .env
 devtools_options.yaml
 
-**/Flutter/Debug.xcconfig
-**/Flutter/Release.xcconfig
-**/Flutter/Flutter-Debug.xcconfig
-**/Flutter/Flutter-Release.xcconfig
 **/Flutter/flutter_export_environment.sh
 **/generated_plugin_registrant.*
 **/generated_plugins.cmake
